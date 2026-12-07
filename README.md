@@ -1,5 +1,5 @@
 # ism2411_capstone_project
-#Video link:
+#Video link: https://youtu.be/S4Qi_0DOoXU
 #How to run it:
 #1. Install pandas, seaborn, and matplotlib.pyplot
 #2. Download or clone my repo and open the capstone folder
