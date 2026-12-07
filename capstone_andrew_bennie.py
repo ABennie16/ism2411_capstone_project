@@ -1,7 +1,7 @@
 """
-ISM2411 Capstone — [Your Dataset] Analysis
-Author: [Your Name]
-Date:   [Submission Date]
+ISM2411 Capstone — [Ticket Sales] Analysis
+Author: [Andrew Bennie]
+Date:   [12/6/2026]
 
 Business Questions:
   1. Which product category drove the most revenue, and was that consistent across all four regions?
